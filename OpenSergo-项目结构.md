@@ -1,3 +1,5 @@
+注：最新内容请参考 [OpenSergo 官方网站](https://opensergo.io/zh-cn/docs/what-is-opensergo/architecture/)
+
 ![image](https://user-images.githubusercontent.com/9434884/180163304-6d75bac6-43c7-4e4e-b52d-fd5d8290df51.png)
 
 * [**OpenSergo Spec**](https://github.com/opensergo/opensergo-specification)：Spec 以统一的一套配置/DSL 定义微服务治理规则与配置，确保开发者可以用同一套标准对不同框架、不同协议、不同语言的微服务架构进行统一治理管控。
